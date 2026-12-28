@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --text-color: white;
+  --bg-image: url(./assets/bg-mobile.jpg);
+  --border-color: rgba(255, 255, 255, 0.5);
+  --button-color: rgba(255, 255, 255, 0.05);
+  --hover-color: rgba(255, 255, 255, 0.2);
+  --switch-icon: url(./assets/moon-stars.svg);
+}
+
+.light {
+  --text-color: black;
+  --bg-image: url(./assets/bg-mobile-light.jpg);
+  --border-color: rgba(0, 0, 0, 0.5);
+  --button-color: rgba(0, 0, 0, 0.05);
+  --hover-color: rgba(0, 0, 0, 0.1);
+  --switch-icon: url(./assets/sun.svg);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg-image) no-repeat top center / cover;
+  color: var(--text-color);
+  font-family: "Inter", sans-serif;
+}
+
+a {
+  color: var(--text-color);
+}
+
+#container {
+  max-width: 588px;
+  margin: 0 auto;
+  padding: 56px 24px 0;
+}
+
+/* perfil */
+#profile {
+  padding: 24px;
+  text-align: center;
+}
+
+#profile img {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#profile p {
+  margin-top: 8px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+/* botão de tema */
+#switch {
+  display: block;
+  position: relative;
+  width: 64px;
+  height: 24px;
+  margin: 4px auto;
+  background: var(--button-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+#switch span {
+  position: absolute;
+  top: -5px;
+  left: -1px;
+  width: 32px;
+  height: 32px;
+  background: white var(--switch-icon) no-repeat center;
+  border-radius: 50%;
+  transition: left 0.2s;
+}
+
+.light #switch span {
+  left: 31px;
+}
+
+#switch:hover span {
+  outline: 8px solid var(--hover-color);
+}
+
+/* links */
+#links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 0;
+  list-style: none;
+}
+
+#links a {
+  display: block;
+  padding: 16px 24px;
+  background: var(--button-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  backdrop-filter: blur(4px);
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+
+#links a:hover {
+  border-color: var(--text-color);
+}
+
+/* redes sociais */
+#social-links {
+  display: flex;
+  justify-content: center;
+  padding: 24px 0;
+  font-size: 24px;
+}
+
+#social-links a {
+  display: flex;
+  padding: 16px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+#social-links a:hover {
+  background: var(--hover-color);
+}
+
+footer {
+  padding: 24px 0;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (min-width: 700px) {
+  :root {
+    --bg-image: url(./assets/bg-desktop.jpg);
+  }
+
+  .light {
+    --bg-image: url(./assets/bg-desktop-light.jpg);
+  }
+}
