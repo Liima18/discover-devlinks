@@ -30,7 +30,7 @@ Esse projeto foi desenvolvido com as seguintes tecnologias:
 
 O DevLinks é um agregador de links para usar como cartão de visitas online. A página é responsiva e tem tema claro e escuro.
 
-Para ver o projeto, baixe os arquivos e abra o `index.html` no navegador.
+- [Acesse o projeto finalizado, online](https://liima18.github.io/discover-devlinks)
 
 ## 🔖 Layout
 
